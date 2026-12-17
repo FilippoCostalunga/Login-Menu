@@ -8,4 +8,4 @@ Made the site responsive across different screen sizes and wrote the code 100% f
 The links on the page aren't functional, as the focus of this exercise is purely visual.
 
 Link:
-<a href="https://filippocostalunga.github.io/Login-Menu/" target="_blank">
+<a href="https://filippocostalunga.github.io/Login-Menu/" target="_blank">Open the exercise</a>

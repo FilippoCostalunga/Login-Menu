@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>InsideBox Sign Up</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <main class="container">
+        <div class="left">
+            <header>
+                <img src="images/insideb-logo.svg" alt="">
+                <p>InsideBox</p>
+            </header>
+            <section class="titles">
+                <p>Start your journey</p>
+                <h1>Sign Up to InsideBox</h1>
+            </section>
+            <form>
+                <div class="email-box">
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" placeholder="example@email.com" required>
+                    <div class="email-logo"></div> 
+                </div>
+                <div class="password-box">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="******" required>
+                    <button class="eye" type="button" id="toggle-password" aria-label="Show password"></button>
+                </div>
+                <button class="submit-btn" type="submit">Sign Up</button>
+            </form>
+            <p class="sign-up-with">or sign up with</p>
+            <div class="logos">
+                <a href="https://www.facebook.com/?locale=en" target="_blank"><div class="logo" id="facebook"></div></a>
+                <a href="https://www.google.com/?hl=en" target="_blank"><div class="logo" id="google"></div></a>
+                <a href="https://www.apple.com/store" target="_blank"><div class="logo" id="apple"></div></a> 
+            </div>
+            <footer>
+                <p>
+                    Have an account?
+                    <a href="#">sign in</a>
+                </p>
+            </footer>
+        </div>
+        <div class="right">
+            <img src="images/BG-img.jpg" alt="">
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
